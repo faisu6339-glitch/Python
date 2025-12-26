@@ -1,0 +1,3 @@
+import faisal
+
+faisal.welcome()
